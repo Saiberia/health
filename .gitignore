@@ -1,11 +1,7 @@
 ```
 # Dependencies
 .dart_tool/
-.packages
 .pub/
-pubspec.lock
-
-# Build outputs
 build/
 
 # Environment
@@ -13,21 +9,17 @@ build/
 .env.local
 *.env.*
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
 
-# IDE
-.idea/
+# Editor/IDE
 .vscode/
+.idea/
 *.swp
 *.swo
 
-# OS
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 ```

@@ -32,7 +32,7 @@ dependencies:
   # Sync
   shelf: ^1.4.1
   shelf_router: ^1.1.4
-  nsd: ^2.1.0
+  nsd: ^4.0.4
   http: ^1.2.1
   
   # Encryption
