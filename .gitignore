@@ -1,0 +1,44 @@
+```
+# Dependencies
+.dart_tool/
+.build/
+dependencies/
+
+# Build outputs
+build/
+**/build/
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+*.coverage
+
+# Temporary files
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Flutter specific
+**/ios/.symlinks
+**/android/.gradle
+**/android/gradle
+**/android/build
+**/android/app/build
+**/windows/Flutter/flutter_windows.dll
+**/windows/runner/Release
+**/macos/Flutter/ephemeral
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+```
