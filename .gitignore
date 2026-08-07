@@ -2,11 +2,13 @@
 # Dependencies
 .dart_tool/
 .packages
+.pub/
 
 # Build outputs
 build/
+dist/
 
-# Environment
+# Environment variables
 .env
 .env.local
 *.env.*
@@ -14,51 +16,31 @@ build/
 # Logs
 *.log
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# IDE files
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python cache (if Python project alongside Dart)
+# Python cache (if any Python files exist)
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.Python
-*.so
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Node modules (if any JS/TS files exist)
+node_modules/
+
+# Virtual environments (if any Python files exist)
+venv/
+.venv/
 ```

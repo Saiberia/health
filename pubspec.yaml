@@ -47,7 +47,6 @@ dependencies:
   intl: ^0.19.0
   file_picker: ^8.0.5
   share_plus: ^10.0.0
-  flutter_tray: ^1.0.0
   
   # Utilities
   uuid: ^4.4.0
