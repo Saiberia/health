@@ -40,7 +40,8 @@ dependencies:
   crypto: ^3.0.3
   
   # AI
-  openai_dart: ^1.0.0
+  # Using http package directly for OpenAI-compatible APIs (no extra dependency needed)
+  # openai_dart removed due to SDK version constraints
   
   # UI
   google_fonts: ^6.2.1
